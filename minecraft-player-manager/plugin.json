@@ -1,0 +1,17 @@
+{
+    "id": "minecraft-player-manager",
+    "name": "Minecraft Player Manager",
+    "description": "Manage Minecraft players directly from the Pelican Panel.",
+    "category": "plugin",
+    "url": "https://github.com/kumagames-fou/minecraft-player-manager",
+    "update_url": null,
+    "version": "1.5",
+    "author": "KumaGames, Forked by Wispy",
+    "namespace": "KumaGames\\GamePlayerManager",
+    "class": "GamePlayerManagerPlugin",
+    "panels": [
+        "admin",
+        "server"
+    ],
+    "panel_version": null
+}
